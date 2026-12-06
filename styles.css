@@ -187,6 +187,12 @@ section { border-bottom: 1.5px solid var(--rule); }
   perspective: 1100px;
 }
 .case .text-col { padding: clamp(40px,7vw,96px) clamp(20px,4vw,56px); }
+.app-screenshot {
+  display: block;
+  width: clamp(220px, 22vw, 290px);
+  max-width: 100%;
+  height: auto;
+}
 
 .idx {
   font-family: var(--grotesk); font-weight: 800;
